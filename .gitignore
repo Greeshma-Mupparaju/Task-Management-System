@@ -1,0 +1,23 @@
+# dependencies
+client/node_modules/
+server/node_modules/
+
+# production build
+client/build/
+server/build/
+
+# misc
+.DS_Store
+npm-debug.log*
+
+# local environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+server/.env
+client/.env
+
+# logs
+*.log
